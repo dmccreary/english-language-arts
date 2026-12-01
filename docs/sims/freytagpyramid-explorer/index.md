@@ -4,8 +4,10 @@ description: "Identify (L1 — Remember) and apply (L3 — Apply) the five stage
 status: scaffold
 library: p5.js
 bloom_level: 3
-image: /sims/freytagpyramid-explorer/freytagpyramid-explorer.png
+image: sims/freytagpyramid-explorer/freytagpyramid-explorer.png
 og:image: /sims/freytagpyramid-explorer/freytagpyramid-explorer.png
+social:
+  cards: false
 ---
 
 # Freytag's Pyramid — Plot Structure Explorer

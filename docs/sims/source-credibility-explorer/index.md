@@ -4,8 +4,10 @@ description: "Evaluate (L5 — Evaluate) multiple sources on the same issue by m
 status: scaffold
 library: Chart.js
 bloom_level: 5
-image: /sims/source-credibility-explorer/source-credibility-explorer.png
+image: sims/source-credibility-explorer/source-credibility-explorer.png
 og:image: /sims/source-credibility-explorer/source-credibility-explorer.png
+social:
+  cards: false
 ---
 
 # Source Credibility Spectrum

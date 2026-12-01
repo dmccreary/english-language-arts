@@ -4,8 +4,10 @@ description: "Identify (L1 — Remember) and contextualize (L2 — Understand) t
 status: scaffold
 library: vis-timeline
 bloom_level: 2
-image: /sims/literary-periods-timeline/literary-periods-timeline.png
+image: sims/literary-periods-timeline/literary-periods-timeline.png
 og:image: /sims/literary-periods-timeline/literary-periods-timeline.png
+social:
+  cards: false
 ---
 
 # American Literary Periods — Timeline Explorer

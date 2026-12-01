@@ -1,7 +1,7 @@
 ---
 title: A Brief History of the English Language
 description: Interactive timeline of English language history — Old English through Modern English, with rich infoboxes explaining etymology, Norman French, the Great Vowel Shift, and why spelling is "inconsistent." Supports chapters 12–13 on grammar and conventions.
-image: /sims/timeline-of-english/timeline-of-english.png
+image: sims/timeline-of-english/timeline-of-english.png
 og:image: /sims/timeline-of-english/timeline-of-english.png
 twitter:image: /sims/timeline-of-english/timeline-of-english.png
 social:

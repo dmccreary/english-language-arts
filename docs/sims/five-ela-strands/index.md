@@ -4,8 +4,10 @@ description: "Recall the five ELA strands and explain how they form an interconn
 status: approved
 library: Mermaid
 bloom_level: 2
-image: /sims/five-ela-strands/five-ela-strands.png
+image: sims/five-ela-strands/five-ela-strands.png
 og:image: /sims/five-ela-strands/five-ela-strands.png
+social:
+  cards: false
 ---
 
 # The Five ELA Strands — Interactive Overview

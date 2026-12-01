@@ -4,8 +4,10 @@ description: "Distinguish (L2 — Understand) between scene, summary, and flashb
 status: scaffold
 library: vis-timeline
 bloom_level: 2
-image: /sims/narrative-timeline-explorer/narrative-timeline-explorer.png
+image: sims/narrative-timeline-explorer/narrative-timeline-explorer.png
 og:image: /sims/narrative-timeline-explorer/narrative-timeline-explorer.png
+social:
+  cards: false
 ---
 
 # Narrative Time — Scene, Summary, and Flashback

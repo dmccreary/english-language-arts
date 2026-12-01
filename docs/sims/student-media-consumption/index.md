@@ -1,7 +1,7 @@
 ---
 title: Teen Media Consumption — Hours Per Day
 description: Interactive horizontal bar chart showing how many hours per day the average US high school student spends consuming different media types, with a toggle to compare boys vs. girls. Data sourced from Common Sense Media 2023 and the American Time Use Survey.
-image: /sims/student-media-consumption/student-media-consumption.png
+image: sims/student-media-consumption/student-media-consumption.png
 og:image: /sims/student-media-consumption/student-media-consumption.png
 twitter:image: /sims/student-media-consumption/student-media-consumption.png
 social:

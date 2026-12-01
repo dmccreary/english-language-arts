@@ -4,8 +4,10 @@ description: "Apply (L3 — Apply) the Toulmin model to identify and label the c
 status: scaffold
 library: vis-network
 bloom_level: 3
-image: /sims/argument-anatomy-explorer/argument-anatomy-explorer.png
+image: sims/argument-anatomy-explorer/argument-anatomy-explorer.png
 og:image: /sims/argument-anatomy-explorer/argument-anatomy-explorer.png
+social:
+  cards: false
 ---
 
 # The Anatomy of an Argument

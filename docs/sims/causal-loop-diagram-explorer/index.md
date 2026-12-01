@@ -4,8 +4,10 @@ description: "Apply (L3 — Apply) systems thinking by constructing and interpre
 status: scaffold
 library: vis-network
 bloom_level: 3
-image: /sims/causal-loop-diagram-explorer/causal-loop-diagram-explorer.png
+image: sims/causal-loop-diagram-explorer/causal-loop-diagram-explorer.png
 og:image: /sims/causal-loop-diagram-explorer/causal-loop-diagram-explorer.png
+social:
+  cards: false
 ---
 
 # Causal Loop Diagram Explorer

@@ -4,8 +4,10 @@ description: "Apply (L3 — Apply) morphological analysis by identifying word ro
 status: scaffold
 library: vis-network
 bloom_level: 3
-image: /sims/vocabulary-morphology-explorer/vocabulary-morphology-explorer.png
+image: sims/vocabulary-morphology-explorer/vocabulary-morphology-explorer.png
 og:image: /sims/vocabulary-morphology-explorer/vocabulary-morphology-explorer.png
+social:
+  cards: false
 ---
 
 # Vocabulary Morphology Explorer

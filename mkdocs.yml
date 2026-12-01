@@ -149,6 +149,8 @@ nav:
 # Theme configuration
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   # Once a logo is generated, point this at docs/img/logo.png or a mascot pose:
   logo: img/mascot/neutral.png
   favicon: img/favicon.ico
@@ -217,17 +219,15 @@ extra_css:
 
 # Exclude prompt scratch files, image prompts, mascot character sheets, and TODOs from build/search/sitemap
 exclude_docs: |
-  **/image-prompt*.md
-  **/image-prompts*.md
-  **/cover-prompt.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
   img/mascot/character-sheet.md
   prompts/*
   **/TODO.md
 
-# Rebuild on changes during `mkdocs serve`
-watch:
-  - docs
-  - mkdocs.yml
+# Hooks
+hooks:
+  - hooks/mkdocs_serve_warning.py
 
 # Copyright
 copyright: 'Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.'

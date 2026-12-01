@@ -4,8 +4,10 @@ description: "Compare and contrast (L2 — Understand) the four major poetry for
 status: scaffold
 library: p5.js
 bloom_level: 2
-image: /sims/poetry-forms-explorer/poetry-forms-explorer.png
+image: sims/poetry-forms-explorer/poetry-forms-explorer.png
 og:image: /sims/poetry-forms-explorer/poetry-forms-explorer.png
+social:
+  cards: false
 ---
 
 # Poetry Forms Comparison

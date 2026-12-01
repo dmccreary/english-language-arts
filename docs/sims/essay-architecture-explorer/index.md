@@ -4,8 +4,10 @@ description: "Apply (L3 — Apply) the structural conventions of argumentative e
 status: scaffold
 library: vis-network
 bloom_level: 3
-image: /sims/essay-architecture-explorer/essay-architecture-explorer.png
+image: sims/essay-architecture-explorer/essay-architecture-explorer.png
 og:image: /sims/essay-architecture-explorer/essay-architecture-explorer.png
+social:
+  cards: false
 ---
 
 # The Essay Architecture Explorer

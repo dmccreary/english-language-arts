@@ -4,8 +4,10 @@ description: "Identify (L1 — Remember) and distinguish (L2 — Understand) the
 status: scaffold
 library: p5.js
 bloom_level: 2
-image: /sims/figurative-language-explorer/figurative-language-explorer.png
+image: sims/figurative-language-explorer/figurative-language-explorer.png
 og:image: /sims/figurative-language-explorer/figurative-language-explorer.png
+social:
+  cards: false
 ---
 
 # Figurative Language Explorer

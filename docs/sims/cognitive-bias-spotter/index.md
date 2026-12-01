@@ -4,8 +4,10 @@ description: "Apply (L3 — Apply) knowledge of cognitive biases by correctly id
 status: scaffold
 library: p5.js
 bloom_level: 3
-image: /sims/cognitive-bias-spotter/cognitive-bias-spotter.png
+image: sims/cognitive-bias-spotter/cognitive-bias-spotter.png
 og:image: /sims/cognitive-bias-spotter/cognitive-bias-spotter.png
+social:
+  cards: false
 ---
 
 # Cognitive Bias Spotter

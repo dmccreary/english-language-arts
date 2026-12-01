@@ -4,8 +4,10 @@ description: "Apply (L3 — Apply) knowledge of seven logical fallacies to corre
 status: scaffold
 library: p5.js
 bloom_level: 3
-image: /sims/logical-fallacy-navigator/logical-fallacy-navigator.png
+image: sims/logical-fallacy-navigator/logical-fallacy-navigator.png
 og:image: /sims/logical-fallacy-navigator/logical-fallacy-navigator.png
+social:
+  cards: false
 ---
 
 # Logical Fallacy Navigator

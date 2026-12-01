@@ -4,8 +4,10 @@ description: "Understand (L2 — Understand) the chronological relationships amo
 status: scaffold
 library: vis-timeline
 bloom_level: 2
-image: /sims/foundational-documents-timeline/foundational-documents-timeline.png
+image: sims/foundational-documents-timeline/foundational-documents-timeline.png
 og:image: /sims/foundational-documents-timeline/foundational-documents-timeline.png
+social:
+  cards: false
 ---
 
 # The American Intellectual Tradition Timeline

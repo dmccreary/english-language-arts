@@ -29,9 +29,9 @@ Before surveying the formats themselves, it is worth pausing on a factual questi
 
 The interactive chart below draws on the *Common Sense Census: Media Use by Tweens and Teens, 2023* — the most comprehensive annual survey of youth media habits in the United States. It shows average daily hours of **entertainment** screen time (school and homework excluded) for US students in grades 9–12, broken down by media category. Use the toggle to compare boys and girls.
 
-<iframe src="../../sims/student-media-consumption/main.html" height="532px" width="100%" scrolling="no"></iframe>
+<iframe src="../sims/student-media-consumption/main.html" height="532px" width="100%" scrolling="no"></iframe>
 
-[View the Teen Media Consumption MicroSim Fullscreen](../../sims/student-media-consumption/main.html){ .md-button .md-button--primary }
+[View the Teen Media Consumption MicroSim Fullscreen](../sims/student-media-consumption/main.html){ .md-button .md-button--primary }
 
 Two findings from this data are worth holding in mind as you read this appendix.
 

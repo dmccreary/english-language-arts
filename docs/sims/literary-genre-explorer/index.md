@@ -4,8 +4,10 @@ description: "Classify (L2 — Understand) the four major literary categories an
 status: scaffold
 library: vis-network
 bloom_level: 2
-image: /sims/literary-genre-explorer/literary-genre-explorer.png
+image: sims/literary-genre-explorer/literary-genre-explorer.png
 og:image: /sims/literary-genre-explorer/literary-genre-explorer.png
+social:
+  cards: false
 ---
 
 # The Literary Genre Landscape

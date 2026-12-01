@@ -4,8 +4,10 @@ description: "Apply understanding of Lexile levels to identify appropriately cha
 status: scaffold
 library: p5.js
 bloom_level: 3
-image: /sims/lexile-level-explorer/lexile-level-explorer.png
+image: sims/lexile-level-explorer/lexile-level-explorer.png
 og:image: /sims/lexile-level-explorer/lexile-level-explorer.png
+social:
+  cards: false
 ---
 
 # Lexile Level Explorer — Text Complexity in Action

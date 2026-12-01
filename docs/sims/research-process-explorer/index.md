@@ -4,8 +4,10 @@ description: "Apply (L3 — Apply) the research methodology framework by mapping
 status: scaffold
 library: vis-network
 bloom_level: 3
-image: /sims/research-process-explorer/research-process-explorer.png
+image: sims/research-process-explorer/research-process-explorer.png
 og:image: /sims/research-process-explorer/research-process-explorer.png
+social:
+  cards: false
 ---
 
 # The Research Writing Process

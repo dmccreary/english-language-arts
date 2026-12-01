@@ -4,8 +4,10 @@ description: "Apply (L3 — Apply) knowledge of sentence types and clause struct
 status: scaffold
 library: p5.js
 bloom_level: 3
-image: /sims/sentence-structure-analyzer/sentence-structure-analyzer.png
+image: sims/sentence-structure-analyzer/sentence-structure-analyzer.png
 og:image: /sims/sentence-structure-analyzer/sentence-structure-analyzer.png
+social:
+  cards: false
 ---
 
 # Sentence Structure Analyzer

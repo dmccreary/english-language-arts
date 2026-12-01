@@ -4,8 +4,10 @@ description: "Understand (L2 — Understand) the structure and participant roles
 status: review
 library: vis-network
 bloom_level: 2
-image: /sims/discussion-structure-visualizer/discussion-structure-visualizer.png
+image: sims/discussion-structure-visualizer/discussion-structure-visualizer.png
 og:image: /sims/discussion-structure-visualizer/discussion-structure-visualizer.png
+social:
+  cards: false
 ---
 
 # Interactive Academic Discussion Protocol Map
