@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/english-language-arts/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -52,10 +53,11 @@ cd english-language-arts
 
 ### Install Dependencies
 
-This project uses MkDocs with the Material theme and several plugins:
+This project uses MkDocs with the Material theme and several plugins. It also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team:
 
 ```bash
-pip install mkdocs mkdocs-material mkdocs-glightbox
+pip install mkdocs mkdocs-material mkdocs-glightbox   # the established builder
+pip install zensical                                  # the new one
 ```
 
 ### Build and Serve Locally
@@ -64,6 +66,7 @@ Serve locally with live reload:
 
 ```bash
 mkdocs serve
+zensical serve
 ```
 
 Open your browser to `http://localhost:8000`
@@ -72,6 +75,7 @@ Build the static site:
 
 ```bash
 mkdocs build
+zensical build -s
 ```
 
 ### Deploy to GitHub Pages
@@ -159,6 +163,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Beautiful, responsive theme with rich navigation features
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** — Creative coding library from NYU ITP, used for all MicroSims
 - **[vis-network](https://visjs.org/)** — Network visualization library powering the learning graph viewer
 - **[Mermaid](https://mermaid.js.org/)** — Diagram-as-code library for flowcharts and concept diagrams
